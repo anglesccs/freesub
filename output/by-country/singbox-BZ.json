@@ -4,15 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
-      "server": "203.198.86.142",
+      "type": "vless",
+      "tag": "🇧🇿 BZ 01 - xiaohe",
+      "server": "172.67.168.139",
       "server_port": 443,
-      "password": "fcd39788-ca23-11ed-86e2-f23c913c8d2b",
+      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
       "tls": {
         "enabled": true,
-        "server_name": "29e91103-tpneo0-u2e9xs-2b2n.nw4.hyhuawei.com",
+        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
         "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
+        "headers": {
+          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
+        }
       }
     },
     {
@@ -20,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe"
+        "🇧🇿 BZ 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe"
+        "🇧🇿 BZ 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
