@@ -5,11 +5,11 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
-  server: vde.b.qaz.it.com
+  server: 132.243.242.216
   port: 9543
   udp: true
   type: vless
-  uuid: a9b542bb-38ef-4cb4-9bba-0741f84222af
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
