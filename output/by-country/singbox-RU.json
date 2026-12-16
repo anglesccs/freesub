@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
-    },
-    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
       "server": "222.167.237.177",
       "server_port": 443,
       "uuid": "f4a16e97-d212-4693-aca6-156e7ae21d28",
@@ -21,10 +13,6 @@
         "enabled": true,
         "server_name": "myrtle-sound.cdn.cachefleet.com",
         "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -36,120 +24,79 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
+    },
+    {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
-      "server": "159.194.229.179",
+      "server": "95.129.236.54",
       "server_port": 443,
-      "uuid": "110bbb92-bdb1-4970-8989-7b2c6e5a1762",
-      "flow": "xtls-rprx-vision",
+      "uuid": "3eb28e94-7137-4597-9cc1-e54481ca1f52",
       "tls": {
         "enabled": true,
-        "server_name": "static.rutube.ru",
+        "server_name": "lk.nehtar.online",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno",
-          "short_id": "00000000"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/gateway/v1/ws/664a6330e44c11cef47aba817f840caa",
+        "headers": {
+          "Host": "lk.nehtar.online"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
-      "server": "api.14887277.xyz",
+      "server": "nd2.efv.me",
       "server_port": 443,
-      "uuid": "aaae4a69-4dfa-0001-87e7-c65107bdca05",
+      "uuid": "5b8b7a66-9e15-473b-8c67-ac3fa7191808",
       "tls": {
         "enabled": true,
-        "server_name": "bioton-trade.ru",
+        "server_name": "nd2.efv.me",
         "insecure": false,
         "alpn": [
-          "http/1.1"
+          "h2"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "fade.api.14887277.xyz"
-        }
+        "type": "grpc",
+        "service_name": "media.60d44c201fc77d48.SessionGateway"
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 05 - xiaohe",
-      "server": "3ac64dg.msk5.hopnode.icu",
+      "server": "f776ae32.al4.hopnode.icu",
       "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "uuid": "e777327e-b885-4aba-9a4f-e0d0fc0986fb",
       "tls": {
         "enabled": true,
-        "server_name": "3ac64dg.msk5.hopnode.icu",
+        "server_name": "f776ae32.al4.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
-          "short_id": "36042356472229fd"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "df15f9ab7ee1"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - xiaohe",
-      "server": "178.130.46.77",
-      "server_port": 443,
-      "uuid": "f4e6c89d-42e8-4a96-9a29-99645f97f755",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.netlify.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do",
-          "short_id": "a0965d38b04e"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - xiaohe",
-      "server": "api.14887277.xyz",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "bioton-trade.ru",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "fade.api.14887277.xyz"
+          "public_key": "Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik",
+          "short_id": "dc05dd1014774457"
         }
       }
     },
@@ -162,9 +109,7 @@
         "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 05 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 06 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 07 - xiaohe"
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaohe"
       ]
     },
     {
@@ -175,9 +120,7 @@
         "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 05 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 06 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 07 - xiaohe"
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
