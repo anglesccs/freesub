@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: 168.222.66.18
+  server: leviko-tr1857.shopingggg.ir
   port: 19999
   udp: true
   type: ss
@@ -30,7 +30,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   server: 168.222.66.17
   port: 1270
@@ -43,17 +43,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
-  server: 168.222.66.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
   server: 38.17.64.196
   port: 443
   udp: true
@@ -66,6 +55,17 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  server: 168.222.66.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
