@@ -30,7 +30,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   udp: true
   type: vmess
@@ -41,7 +41,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   udp: true
   type: vmess
@@ -57,7 +57,7 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 127.0.0.1
+  sni: 'off'
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - xiaohe
   server: 103.115.109.49
@@ -65,8 +65,16 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2
+  sni: https://t.me/oneclickvpnkeys
   skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 08 - xiaohe
+  server: dog-tw.kunlun01dns.com
+  port: 21037
+  udp: true
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
@@ -79,6 +87,7 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 06 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 07 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -91,5 +100,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 06 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 07 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 08 - xiaohe
 rules:
 - MATCH,PROXIES
