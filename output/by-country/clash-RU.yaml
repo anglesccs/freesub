@@ -20,26 +20,50 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: ios
   network: ws
   ws-opts:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 159.194.229.179
+  server: 168.113.187.116
   port: 443
   udp: true
   type: vless
-  uuid: 110bbb92-bdb1-4970-8989-7b2c6e5a1762
+  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '00000000'
-  servername: static.rutube.ru
-  client-fingerprint: firefox
+  servername: files.vpvi.store
+  skip-cert-verify: false
+  client-fingerprint: edge
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 185.86.145.118
+  port: 2053
+  udp: true
+  type: vless
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  tls: true
+  servername: smallyak.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  server: smallyak.com
+  port: 2053
+  udp: true
+  type: vless
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  tls: true
+  servername: smallyak.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   server: cdn.dobrotogether.fun
   port: 443
   udp: true
@@ -54,32 +78,19 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 185.86.145.118
-  port: 2053
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  server: lists.soloramtin.cyou
+  port: 443
   udp: true
   type: vless
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
+  flow: xtls-rprx-vision
   tls: true
-  servername: smallyak.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-    headers:
-      Host: smallyak.com
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  server: smallyak.com
-  port: 2053
-  udp: true
-  type: vless
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  tls: true
-  servername: smallyak.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /api/v2/events
+  reality-opts:
+    public-key: G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY
+    short-id: 91af08b1ce1f
+  servername: www.foxsports.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -91,6 +102,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -102,5 +114,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
 rules:
 - MATCH,PROXIES
