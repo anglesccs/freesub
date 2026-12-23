@@ -4,20 +4,32 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇿🇦 南非 (South Africa) 01 - xiaohe",
-      "server": "102.37.156.224",
+      "server": "187.55.160.118",
       "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "aduB9HGxQHjA2SBMRjkHX6"
+      "uuid": "03d92e9d-fded-4cde-85a8-619bec6cfe1c",
+      "tls": {
+        "enabled": true,
+        "server_name": "quartz-nook.cdn.cachefleet.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "c8x3crmft37rre36"
+      }
     },
     {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 02 - xiaohe",
-      "server": "102.133.165.160",
-      "server_port": 16233,
+      "server": "102.37.156.224",
+      "server_port": 443,
       "method": "chacha20-ietf-poly1305",
-      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
+      "password": "aduB9HGxQHjA2SBMRjkHX6"
     },
     {
       "type": "shadowsocks",
@@ -38,7 +50,7 @@
     {
       "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 05 - xiaohe",
-      "server": "217.217.207.15",
+      "server": "217.217.207.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -51,7 +63,7 @@
     {
       "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 06 - xiaohe",
-      "server": "217.217.207.6",
+      "server": "217.217.207.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -88,6 +100,18 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇿🇦 南非 (South Africa) 09 - xiaohe",
+      "server": "152.175.12.244",
+      "server_port": 55619,
+      "password": "02bc16fa-86f3-4f12-8d83-132264bfd20d",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -99,7 +123,8 @@
         "🇿🇦 南非 (South Africa) 05 - xiaohe",
         "🇿🇦 南非 (South Africa) 06 - xiaohe",
         "🇿🇦 南非 (South Africa) 07 - xiaohe",
-        "🇿🇦 南非 (South Africa) 08 - xiaohe"
+        "🇿🇦 南非 (South Africa) 08 - xiaohe",
+        "🇿🇦 南非 (South Africa) 09 - xiaohe"
       ]
     },
     {
@@ -113,7 +138,8 @@
         "🇿🇦 南非 (South Africa) 05 - xiaohe",
         "🇿🇦 南非 (South Africa) 06 - xiaohe",
         "🇿🇦 南非 (South Africa) 07 - xiaohe",
-        "🇿🇦 南非 (South Africa) 08 - xiaohe"
+        "🇿🇦 南非 (South Africa) 08 - xiaohe",
+        "🇿🇦 南非 (South Africa) 09 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
